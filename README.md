@@ -1,3 +1,16 @@
+# genbun（旧 YOMUYOMU）
+
+> 中国語を母語とする N2〜N1 レベルの日本語学習者向けの精読 Web アプリ。**[genbun.live](https://genbun.live)** で一般公開中。
+> A close-reading web app for Chinese-speaking N2–N1 Japanese learners. Live at [genbun.live](https://genbun.live).
+
+- **主な機能**：難易度ハイライト、タップで辞書引き（活用形にも対応：Sudachi＋ルール）、AI による文の解説（構造化出力＋文法チェックとフォールバック）、復習スケジュール付きの単語帳
+- **技術**：TypeScript（Web）、Python（API・自然言語処理）、PostgreSQL、Redis、Docker、LLM API
+- **開発体制**：AI コーディング支援（Claude・Codex）を活用して個人開発。プロダクト設計とテストは本人が担当
+
+---
+
+以下は開発ログ（中国語）です。 / Development notes below are in Chinese.
+
 # Yomuyomu MVP Monorepo (Phase 6)
 
 Yomuyomu 是面向日语学习者的 Web SaaS 阅读器 MVP。
